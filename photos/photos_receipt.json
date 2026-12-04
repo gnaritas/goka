@@ -1,0 +1,63 @@
+{
+ "slug": "goka",
+ "biz": "Goka",
+ "detail_name": "G\u014dka",
+ "matched_name": "G\u014dka",
+ "matched_addr": "3503 W Dallas St Floor 2, Houston, TX 77019",
+ "fid": "0x8640c1c5d07d1bd5:0x490e732227a72f13",
+ "source": "google-maps-listing",
+ "verify": "detail-address match 2026-12-04: name G\u014dka + 3503 W Dallas St Floor 2 Houston TX 77019 == card address; phone (346) 352-4092; OpenTable profile 1565080; search-window city gate false-negative (empty addr in window, address verified in detail response)",
+ "harvested": "2026-12-04T10:50:56-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQ-Y2LobGD-KmBROHYNnkyF4YGx1yd9nHqs1HHgGmt5jxIf9ezWv_sihlG3fc3oPG9CoVWVZLsiCONfVjaqWzS1yJVlgV2hcCFFtTsSz5SGZrfOjIhFmmKz2TNrmt2UbW_eQ0PZ2VVluo-=w900-h675-p-k-no",
+   "bytes": 92914,
+   "w": 900,
+   "h": 675,
+   "sha256": "f3f9edd12d1653c1"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNj4cU2dhBEJmXMyywbvb7fpQjL9fM-7MMLN-0SN7fcClPChZOw8mYHPTLbbRWQLtURp_uE8dEigrTaM-evHTSwzyt0lNGMyMZ7cELAZ89TDJ2dJGMTdoef-Zku2Xs4XJW0DsaiMmupMo=w900-h675-p-k-no",
+   "bytes": 50359,
+   "w": 900,
+   "h": 675,
+   "sha256": "e2717b44809ee006"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrxZpF31XCGAusBmN0C1OsG7S7wGAuSTh2rb0nsqN45eceLSly8qy88WILT_ypWtgkm8cZhh_Ji-qAqGt6Tqc6GSnFzjbFYigk43pkcqduP4mfs2Vt0TCXI0k3wceg-63uV7B6tEiB0do=w900-h675-p-k-no",
+   "bytes": 128825,
+   "w": 900,
+   "h": 675,
+   "sha256": "5304c471aa80a5a3"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7Annej1M8MRO1slF4NcKlxNS7RM5tfBIvNNDXxIToZsOhhcZ5POJUpQN8xGwJfEzS-OTyx6f4-LvxKnyox2qsn3Vt2O2YdHuHfsfk3SvEsVXAUC7_5qYh3ry9z220AS2yBA70LPZSr33Q=w900-h675-p-k-no",
+   "bytes": 57325,
+   "w": 900,
+   "h": 675,
+   "sha256": "7b67b017e37d139e"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfahSO51u1fJx-QZqnBjkrkzh0KMc34_VOqPzNiWqht4F2UArCK5mwQmCV8SprxGqVKavqAEc6iDAdUYIjR-8ylSR67CJqwYSgU78KECm6cbM4qNuq9PJGvOL2vsl1aWEXc339KxaZaHmeb=w900-h675-p-k-no",
+   "bytes": 89518,
+   "w": 900,
+   "h": 675,
+   "sha256": "7618d7974be0a8bc"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdupPaesp0m4LE4viioRduPe24uUZWdzvZKxqDDJlMYzWX-4DFNimX9naHpO_VP_S1qodk8zN4UKf4mSvxWRORFm4kh0eDAeivTS77GSSwct-8NNYAgCjOirn9gd0u1KRyI3GFE3XoJWsrT=w900-h675-p-k-no",
+   "bytes": 70067,
+   "w": 900,
+   "h": 675,
+   "sha256": "541762c94e02212a"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

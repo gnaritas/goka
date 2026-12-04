@@ -187,7 +187,7 @@ PAGES["/index.html"] = doc("/", f"{SITE} — Japanese-Mediterranean Restaurant &
     <p class="eyebrow">Montrose · Houston, Texas · Opens December 4, 2026</p>
     <h1 class="wordmark">Gōka <span class="jp" aria-hidden="true">豪火</span></h1>
     <p class="hero-sub">A modern fusion menu of shareable plates, sushi, and vibrant flavors, paired
-    with a high crafted cocktail program — the first U.S. Japanese concept from Mexico City's
+    with a highly crafted cocktail program — the first U.S. Japanese concept from Mexico City's
     Gitano Capital.</p>
     <p class="cta-row">
       <a class="btn solid" href="{OPENTABLE}" rel="noopener">Reserve on OpenTable</a>
@@ -300,7 +300,7 @@ PAGES["/counter.html"] = doc("/counter", f"Kappo Counter &amp; Sushi Program —
 
 # ---------------------------------------------------------------- lounge
 PAGES["/lounge.html"] = doc("/lounge", f"Cocktail Lounge &amp; Rooftop Patio — {SITE}, Houston TX",
-    "A high crafted cocktail program, a rooftop patio, and a late Thu–Sat hour: until 1 a.m. in a "
+    "A highly crafted cocktail program, a rooftop patio, and a late Thu–Sat hour: until 1 a.m. in a "
     "speakeasy-style space above Georgia James in Montrose.",
     f'''<section class="band ink pagehead">
   <div class="wrap">

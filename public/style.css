@@ -28,6 +28,7 @@ img{max-width:100%;height:auto}
 html,body{overflow-x:clip}
 address{font-style:normal}
 .jp{font-family:var(--serif);color:var(--bronze);font-weight:400}
+h1 .jp{display:block;margin-top:.16em;font-size:.6em}
 
 /* header */
 header.top{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 24px;background:var(--ink);border-bottom:1px solid rgba(179,135,78,.35)}

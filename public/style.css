@@ -71,7 +71,7 @@ nav a.navcta:hover{background:var(--bronze);color:var(--ink)}
   color:var(--paper);padding:88px 24px 96px}
 .hero-in{max-width:1060px;margin:0 auto}
 .wordmark{font-size:clamp(3.4rem,11vw,6.4rem);letter-spacing:.04em;color:var(--paper)}
-.wordmark .jp{color:var(--bronze);font-size:.55em;vertical-align:.28em;margin-left:.12em}
+.wordmark .jp{color:var(--bronze);font-size:.55em;vertical-align:.28em;margin-left:.12em;display:inline}
 .hero-sub{max-width:58ch;font-size:1.14rem;color:#e4d9c4;margin-top:20px}
 .herometa{margin-top:22px;font-size:.88rem;color:var(--dim2);letter-spacing:.04em}
 

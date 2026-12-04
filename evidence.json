@@ -1,0 +1,71 @@
+{
+ "slug": "goka",
+ "card": "t_5a031af7",
+ "date": "2026-12-04",
+ "origin": "https://goka-demo.up.railway.app",
+ "project": "onsmalltalk-fleet-3",
+ "service": "accb33e0-3d4d-4306-95e0-53ca07f4d795",
+ "final_deploy": "653e67d9",
+ "deploys": [
+  {
+   "id": "d691b5f2",
+   "status": "SUCCESS",
+   "note": "copy fix + h1 kanji stack"
+  },
+  {
+   "id": "653e67d9",
+   "status": "SUCCESS",
+   "note": "wordmark inline pin \u2014 live"
+  }
+ ],
+ "verify": "PASS 10/10 pages + site (max 442KB)",
+ "sweep": {
+  "runs": 3,
+  "final": "PASS",
+  "shots": 20,
+  "overflow_px": 0,
+  "console_errors": "none (expected 404 line only)"
+ },
+ "funnel": {
+  "pixel_events": [
+   [
+    "OPEN",
+    "goka-redeploy-1204"
+   ],
+   [
+    "CLICK",
+    "goka-t1"
+   ],
+   [
+    "OPEN",
+    "goka-final-1204"
+   ],
+   [
+    "CLICK",
+    "goka-final"
+   ]
+  ],
+  "contact_303": 2,
+  "daily_row": "goka 2026-12-04 contacts=1 partial=1",
+  "coverage_row": true
+ },
+ "map_embed": {
+  "dom_count": 1,
+  "resource_chain": "301->200 google.com/maps/embed pb=!1m2!2m1!1s3503+W+Dallas+St+Floor+2,+Houston,+TX+77019",
+  "sibling": "amalia identical pattern",
+  "blank_in_capture": "artifact class (songbird 11-26)"
+ },
+ "photos": {
+  "count": 6,
+  "source": "google-maps-listing",
+  "shown": 5,
+  "dropped": "photo-2 dup"
+ },
+ "menu_source": "photos/photo-6.jpg transcribed verbatim 2026-12-04 (all 10 items incl. toro ginza)",
+ "fixes": [
+  "high crafted -> highly crafted (index hero + lounge meta x3)",
+  "h1 .jp stacked block (lounge \u5df4 orphan)",
+  ".wordmark .jp display:inline pin"
+ ],
+ "vision_calls": 8
+}

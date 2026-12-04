@@ -1,0 +1,1 @@
+{"name":"goka","version":"1.0.0","private":true,"description":"Goka demo site — Japanese-Mediterranean, Houston TX","scripts":{"start":"node server.js"}}
